@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Gio 👋
 
-<!--
-**Giomaster/Giomaster** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build scalable distributed systems and real-time platforms used in high-performance environments.
 
-Here are some ideas to get you started:
+## 🚀 Expertise
+- Distributed systems & event-driven architecture
+- Real-time communication (WebSockets, streaming)
+- Backend engineering (Go, Node.js)
+- Microservices and system scalability
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ⚙️ Stack
+Go • Node.js • TypeScript • PostgreSQL • Redis • RabbitMQ • Docker • Kubernetes
+
+## 🧠 Currently
+Working on scalable architectures and building products designed to handle real-time interactions at scale.
+
+## 🌍 Remote-first mindset
+Open to global remote opportunities.
+
+## 📫 Contact
+LinkedIn: (link)
