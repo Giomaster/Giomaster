@@ -16,6 +16,3 @@ Working on scalable architectures and building products designed to handle real-
 
 ## 🌍 Remote-first mindset
 Open to global remote opportunities.
-
-## 📫 Contact
-LinkedIn: (link)
